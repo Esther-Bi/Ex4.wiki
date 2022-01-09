@@ -49,10 +49,3 @@ pseudocode:<br>
 A greedy algorithm, starting from the first node in the list, goes over all the other nodes in the list and returns the node in the shortest path by using dijkastra algorithm (can also pass in nodes that are not in the list but in the graph), once a node enters the sorted list it's removed from the list we received. Each time pulling out the next node closest to the current node.<br>
 * _save_to_json:_ save the graph to a new json file.<br>
 * _load_from_json:_ creat the graph from json file. <br>
-* _plot_graph:_ plots the graph using matplotlib.<br>
-
-
-### In order to run our code:
-Download the codes to your Python coding environment, include JSON files. <br>
-Create a new GraphAlgo() object and upload the requested JSON file using the load_from_json function in GraphAlgo.<br>
-Run the functions and view the results and the plotting.
