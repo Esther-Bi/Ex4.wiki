@@ -67,7 +67,7 @@ responsible of showing all data and run the algorithm.<br>
 * _next_edge_<br>
 * _check_events_<br>
 * _start_button_<br>
-* _start_button_<br>
+* _stop_button_<br>
 * _start_button_<br>
 * _start_button_<br>
 
