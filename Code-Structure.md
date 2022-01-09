@@ -29,13 +29,13 @@
 * _remove_task:_  removes the first node from tasks.<br>
 * _already_taken:_  checks if the agent is already going to the pokemon edge.<br>
 * _next_node:_  return the first node in tasks.<br> 
-<br>
+
 ### 4. Agents:
 **agent_dict:** dictionary by agents id that saves all agents of the game <br>
 <br>
 ***functions:***<br>
 * _change_values:_  updates values of all agents according to their id numbers. <br>
-<br>
+
 ### 5. client:
 class of the lecturer.. <br>
 starts and stops the game ext..<br>
@@ -59,16 +59,15 @@ responsible of showing all data and run the algorithm.<br>
 * _draw_opening_background_<br>
 * _draw_background_<br>
 * _draw_pokemons_<br>
-* _draw_opening_background_<br>
 * _draw_agents_<br>
 * _draw_nodes_<br>
 * _draw_edges_<br>
-* _algo_<br>
-* _next_edge_<br>
-* _check_events_<br>
+* _algo:_ runs the game lgorithm. the algorithm is greedy. for each pokemon that is not taken yet, according to it's value, the algorithm will add it to the agent that will get to him as quick he can at the end of his tasks.<br>
+* _next_edge:_ applies for the agent to move to the next edge. <br>
+* _check_events:_ checks for events from the user like exit, stop or start.<br>
 * _start_button_<br>
 * _stop_button_<br>
-* _start_button_<br>
-* _start_button_<br>
-
+* _timer_window_<br>
+* _moves_window_<br>
+* _grade_window_<br>
 <br>
