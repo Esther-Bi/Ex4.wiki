@@ -10,4 +10,5 @@ Opening Of The Game - <br>
 ![opening game](https://user-images.githubusercontent.com/79116742/148681825-290268e4-1b0e-409a-a471-141246273da1.jpeg) <br>
 <br>
 During The Game - <br>
+![during game](https://user-images.githubusercontent.com/79116742/148681869-5a3c1d81-e944-45c2-b452-955af13997ac.jpeg)<br>
 
