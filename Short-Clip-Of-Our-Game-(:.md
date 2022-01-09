@@ -1,1 +1,4 @@
-[clip](file:///C:/Users/97254/Desktop/%D7%9E%D7%93%D7%9E%D7%97/%D7%A9%D7%A0%D7%94%20%D7%91/%D7%A1%D7%9E%D7%A1%D7%98%D7%A8%20%D7%90/%D7%9E%D7%95%D7%A0%D7%97%D7%94%20%D7%A2%D7%A6%D7%9E%D7%99%D7%9D/Ex4/gameRunning.mp4)
+#### to run the game follow the instructions or the clip-<br>
+* at the terminal run the command *"java -jar .\Ex4_Server_v0.0.jar 11"* when the last number is the level of the wanted game.<br>
+* run the class "GUI".<br>
+* press "START" button.<br>
